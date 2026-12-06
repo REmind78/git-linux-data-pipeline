@@ -1,7 +1,7 @@
-# Git Linux Data Pipeline
+#Git Linux Data Pipeline
 
 ## Description
 Project description here.
 
 ## Status
-STATUS_PLACEHOLDER
+STATUS_MERGED
